@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WFH Time Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>WFH Time Calculator</h2>
+
+    <div class="theme-toggle">
+        <label>
+            <input type="checkbox" id="darkToggle">
+            Dark Mode
+        </label>
+    </div>
+
+    <label>WFO Start Time</label>
+    <input type="time" id="wfoStart">
+
+    <label>WFO End Time</label>
+    <input type="time" id="wfoEnd">
+
+    <label>Target Total Hours (HH:MM)</label>
+    <input type="text" id="target" placeholder="09:40">
+
+    <label>WFH End Time</label>
+    <input type="time" id="wfhEnd">
+
+    <label class="checkbox">
+        <input type="checkbox" id="crossMidnight">
+        Cross-Midnight / UK Shift
+    </label>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="result" class="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
